@@ -1,5 +1,5 @@
 {
- "version": "0.9.0",
- "publishedAt": "2026-12-21T08:03:24.246Z",
- "notes": "- **New spending categories: Licences & ID** — Driver's licence, Passport, Proof of age & ID cards (such as an 18+ card), and Other licences, permits & checks. They are added to existing data automatically. Payments to the Australian Passport Office are categorised as Passport. A passport lasts ten years, so mark it *one-off* if you don't want it counted in a single year's cost of living."
+ "version": "0.9.1",
+ "publishedAt": "2026-12-21T10:51:14.286Z",
+ "notes": "- **Fixed: category lists out of order after an update.** New built-in categories (such as Licences & ID) could appear mixed in with another group, e.g. Travel between Licences & ID and its subcategories. Category lists now always show each category followed by its own subcategories, and the built-in order is restored when Geranium opens.\n- **Your own categories appear under their parent** in category lists, after the built-in ones, rather than at the end of the list."
 }
