@@ -1,5 +1,5 @@
 {
- "version": "0.8.6",
- "publishedAt": "2026-11-19T07:23:40.035Z",
- "notes": "- Security: the test runner is upgraded to Vitest 4.1.12, fixing the Vitest and Tinypool advisories (development only — not part of the app). `minimatch` in the desktop packaging tools is moved to 11.0.9. OSV-Scanner is clean again.\n- The weekly maintenance check now uses npm 11 for Geranium, because npm 10 crashes while updating Vitest 4."
+ "version": "0.9.0",
+ "publishedAt": "2026-12-21T08:03:24.246Z",
+ "notes": "- **New spending categories: Licences & ID** — Driver's licence, Passport, Proof of age & ID cards (such as an 18+ card), and Other licences, permits & checks. They are added to existing data automatically. Payments to the Australian Passport Office are categorised as Passport. A passport lasts ten years, so mark it *one-off* if you don't want it counted in a single year's cost of living."
 }
